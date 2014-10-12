@@ -1,12 +1,12 @@
 ## back
-- express
+- express (http://expressjs.com/guide.html)
 
 ## front
 
 ### js
-- angularJS
+- angularJS (ngbp - https://github.com/ngbp/ngbp)
 
 ### css
-- purecss
-- vanilla css
-- autoprefixer (maybe)
+- purecss (http://purecss.io/)
+- vanilla css (future css using http://www.myth.io/)
+- autoprefixer (don't need it with Myth)
