@@ -4,7 +4,9 @@
 ## front
 
 ### js
-- angularJS (ngbp - https://github.com/ngbp/ngbp)
+- angularJS
+ - ngbp - https://github.com/ngbp/ngbp
+ - ng-annotate (DRY) - https://github.com/olov/ng-annotate
 
 ### css
 - purecss (http://purecss.io/)
